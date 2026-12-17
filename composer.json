@@ -1,0 +1,7 @@
+{
+  "name": "rahmatanik/wp-webhook-form",
+  "description": "WordPress shortcode form that posts submissions to any webhook (Make, n8n, Zapier, GoHighLevel) with nonce, honeypot, rate limiting and validation.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": { "php": ">=8.0" }
+}
